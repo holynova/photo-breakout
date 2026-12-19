@@ -38,10 +38,10 @@
 
 同一张示例照片，不同格数与线宽：
 
-| <img src="./assets/readme/examples/example-2x2.png" width="100%" alt="2×2 格示例：人物跃出白色网格"> | <img src="./assets/readme/examples/example-3x3.png" width="100%" alt="3×3 格示例（默认参数）：人物跃出白色网格"> |
+| <img src="./assets/readme/examples/example-2x2.webp" width="100%" alt="2×2 格示例：人物跃出白色网格"> | <img src="./assets/readme/examples/example-3x3.webp" width="100%" alt="3×3 格示例（默认参数）：人物跃出白色网格"> |
 | --- | --- |
 | 2 × 2 格 · 线宽 2.0 · 外框内缩 8 | 3 × 3 格（默认）· 线宽 1.4 · 外框内缩 6 |
-| <img src="./assets/readme/examples/example-4x3.png" width="100%" alt="竖 4 横 3 格示例：人物跃出白色网格"> | <img src="./assets/readme/examples/example-6x4.png" width="100%" alt="竖 6 横 4 格示例：人物跃出白色网格"> |
+| <img src="./assets/readme/examples/example-4x3.webp" width="100%" alt="竖 4 横 3 格示例：人物跃出白色网格"> | <img src="./assets/readme/examples/example-6x4.webp" width="100%" alt="竖 6 横 4 格示例：人物跃出白色网格"> |
 | 竖 4 × 横 3 格 · 线宽 1.0 · 外框内缩 5 | 竖 6 × 横 4 格 · 线宽 0.7 · 外框内缩 4 |
 
 ## 功能

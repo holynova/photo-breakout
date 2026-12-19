@@ -38,10 +38,10 @@ Photo Breakout is a local photo editor for breakout grids: try the sample photo 
 
 The same sample photo with different grids and line widths:
 
-| <img src="./assets/readme/examples/example-2x2.png" width="100%" alt="2×2 grid example: person breaking out of the white grid"> | <img src="./assets/readme/examples/example-3x3.png" width="100%" alt="3×3 grid example (defaults): person breaking out of the white grid"> |
+| <img src="./assets/readme/examples/example-2x2.webp" width="100%" alt="2×2 grid example: person breaking out of the white grid"> | <img src="./assets/readme/examples/example-3x3.webp" width="100%" alt="3×3 grid example (defaults): person breaking out of the white grid"> |
 | --- | --- |
 | 2 × 2 · line width 2.0 · frame inset 8 | 3 × 3 (default) · line width 1.4 · frame inset 6 |
-| <img src="./assets/readme/examples/example-4x3.png" width="100%" alt="4 columns × 3 rows example: person breaking out of the white grid"> | <img src="./assets/readme/examples/example-6x4.png" width="100%" alt="6 columns × 4 rows example: person breaking out of the white grid"> |
+| <img src="./assets/readme/examples/example-4x3.webp" width="100%" alt="4 columns × 3 rows example: person breaking out of the white grid"> | <img src="./assets/readme/examples/example-6x4.webp" width="100%" alt="6 columns × 4 rows example: person breaking out of the white grid"> |
 | 4 cols × 3 rows · line width 1.0 · frame inset 5 | 6 cols × 4 rows · line width 0.7 · frame inset 4 |
 
 ## Features
