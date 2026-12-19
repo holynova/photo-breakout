@@ -10,6 +10,14 @@
   <a href="https://github.com/holynova/photo-breakout">GitHub 仓库</a>
 </p>
 
+
+## 三步做一张破框图
+
+| 1. 导入照片 | 2. 调整效果 | 3. 保存成品 |
+| --- | --- | --- |
+| <img src="./assets/readme/guide-1-original.jpg" width="100%" alt="还没加网格的原图"> | <img src="./assets/readme/guide-2-mask.webp" width="100%" alt="绿色覆盖已选中的人物"> | <img src="./assets/readme/guide-3-result.webp" width="100%" alt="人物挡在白色网格前的成品"> |
+| 选一张或多张人像照片。 | 识别人物后会直接显示网格。可调格数，也可在「抠图」中修整。 | 确认网格效果后，点「导出」。 |
+
 破框是一款照片本地抠像与破框网格编辑器：打开网页试用示例照片，或跟着三步教程导入自己的照片；浏览器自动识别人像，让人物遮住白色分隔线，做出人物"跃出"网格的效果。横纵格数、线宽、外框都可调，调好导出 PNG。照片全程在本机处理。
 
 
@@ -24,6 +32,17 @@
 <p align="center">
   <img src="./assets/readme/screenshot-mobile.png" width="300" alt="手机工作台：同一张示例照片，底部是横格、竖格、线宽、外框内缩控件">
 </p>
+
+
+## 示例
+
+同一张示例照片，不同格数与线宽：
+
+| <img src="./assets/readme/examples/example-2x2.png" width="100%" alt="2×2 格示例：人物跃出白色网格"> | <img src="./assets/readme/examples/example-3x3.png" width="100%" alt="3×3 格示例（默认参数）：人物跃出白色网格"> |
+| --- | --- |
+| 2 × 2 格 · 线宽 2.0 · 外框内缩 8 | 3 × 3 格（默认）· 线宽 1.4 · 外框内缩 6 |
+| <img src="./assets/readme/examples/example-4x3.png" width="100%" alt="竖 4 横 3 格示例：人物跃出白色网格"> | <img src="./assets/readme/examples/example-6x4.png" width="100%" alt="竖 6 横 4 格示例：人物跃出白色网格"> |
+| 竖 4 × 横 3 格 · 线宽 1.0 · 外框内缩 5 | 竖 6 × 横 4 格 · 线宽 0.7 · 外框内缩 4 |
 
 ## 功能
 
