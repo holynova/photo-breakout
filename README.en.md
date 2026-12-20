@@ -85,3 +85,7 @@ src/download.js     PNG export
 public/model/       SelfieMulticlass model (~16 MB) + license notes
 public/sample/      Sample photo and guide images
 ```
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=holynova/photo-breakout&type=Date)](https://www.star-history.com/#holynova/photo-breakout&Date)

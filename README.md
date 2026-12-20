@@ -85,3 +85,7 @@ src/download.js     PNG 导出
 public/model/       SelfieMulticlass 模型（约 16 MB）+ 授权说明
 public/sample/      示例照片与引导图
 ```
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=holynova/photo-breakout&type=Date)](https://www.star-history.com/#holynova/photo-breakout&Date)
