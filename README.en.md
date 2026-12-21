@@ -26,24 +26,36 @@ Photo Breakout is a local photo editor for breakout grids: try the sample photo 
 
 ## Screenshots
 
-<p align="center">
-  <img src="./assets/readme/screenshot-desktop.png" width="100%" alt="Desktop workbench: snowy-mountain sample photo, a person in red breaking out of a 3×3 white grid, grid controls panel on the right">
-</p>
-
-<p align="center">
-  <img src="./assets/readme/screenshot-mobile.png" width="300" alt="Mobile workbench: the same sample photo, with rows, columns, line width, and frame inset controls at the bottom">
-</p>
+<table>
+  <tr>
+    <th align="center">Desktop</th>
+    <th align="center">Mobile</th>
+  </tr>
+  <tr>
+    <td align="center" width="76%"><img src="./assets/readme/screenshot-desktop.png" width="100%" alt="Desktop workbench: snowy-mountain sample photo, a person in red breaking out of a 3×3 white grid, grid controls panel on the right"></td>
+    <td align="center" width="24%"><img src="./assets/readme/screenshot-mobile.png" width="100%" alt="Mobile workbench: the same sample photo, with rows, columns, line width, and frame inset controls at the bottom"></td>
+  </tr>
+</table>
 
 
 ## Examples
 
 The same sample photo with different grids and line widths:
 
-| <img src="./assets/readme/examples/example-2x2.webp" width="100%" alt="2×2 grid example: person breaking out of the white grid"> | <img src="./assets/readme/examples/example-3x3.webp" width="100%" alt="3×3 grid example (defaults): person breaking out of the white grid"> |
-| --- | --- |
-| 2 × 2 · line width 2.0 · frame inset 8 | 3 × 3 (default) · line width 1.4 · frame inset 6 |
-| <img src="./assets/readme/examples/example-4x3.webp" width="100%" alt="4 columns × 3 rows example: person breaking out of the white grid"> | <img src="./assets/readme/examples/example-6x4.webp" width="100%" alt="6 columns × 4 rows example: person breaking out of the white grid"> |
-| 4 cols × 3 rows · line width 1.0 · frame inset 5 | 6 cols × 4 rows · line width 0.7 · frame inset 4 |
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="./assets/readme/examples/example-4x1.webp" width="100%" alt="3 vertical lines (4 cols × 1 row) example: person breaking out of the white vertical lines"></td>
+    <td align="center" width="25%"><img src="./assets/readme/examples/example-2x2.webp" width="100%" alt="2×2 grid example: person breaking out of the white grid"></td>
+    <td align="center" width="25%"><img src="./assets/readme/examples/example-4x3.webp" width="100%" alt="4 columns × 3 rows example: person breaking out of the white grid"></td>
+    <td align="center" width="25%"><img src="./assets/readme/examples/example-6x4.webp" width="100%" alt="6 columns × 4 rows example: person breaking out of the white grid"></td>
+  </tr>
+  <tr>
+    <td align="center">3 vertical lines (4×1)<br>width 3.0 · inset 6</td>
+    <td align="center">2 × 2 grid<br>width 3.2 · inset 8</td>
+    <td align="center">4 cols × 3 rows<br>width 2.2 · inset 5</td>
+    <td align="center">6 cols × 4 rows<br>width 1.8 · inset 4</td>
+  </tr>
+</table>
 
 ## Features
 

@@ -26,24 +26,36 @@
 
 ## 截图
 
-<p align="center">
-  <img src="./assets/readme/screenshot-desktop.png" width="100%" alt="桌面工作台：雪山示例照片，红衣人物跃出 3×3 白色网格，右侧是网格调整面板">
-</p>
-
-<p align="center">
-  <img src="./assets/readme/screenshot-mobile.png" width="300" alt="手机工作台：同一张示例照片，底部是横格、竖格、线宽、外框内缩控件">
-</p>
+<table>
+  <tr>
+    <th align="center">桌面工作台</th>
+    <th align="center">手机工作台</th>
+  </tr>
+  <tr>
+    <td align="center" width="76%"><img src="./assets/readme/screenshot-desktop.png" width="100%" alt="桌面工作台：雪山示例照片，红衣人物跃出 3×3 白色网格，右侧是网格调整面板"></td>
+    <td align="center" width="24%"><img src="./assets/readme/screenshot-mobile.png" width="100%" alt="手机工作台：同一张示例照片，底部是横格、竖格、线宽、外框内缩控件"></td>
+  </tr>
+</table>
 
 
 ## 示例
 
 同一张示例照片，不同格数与线宽：
 
-| <img src="./assets/readme/examples/example-2x2.webp" width="100%" alt="2×2 格示例：人物跃出白色网格"> | <img src="./assets/readme/examples/example-3x3.webp" width="100%" alt="3×3 格示例（默认参数）：人物跃出白色网格"> |
-| --- | --- |
-| 2 × 2 格 · 线宽 2.0 · 外框内缩 8 | 3 × 3 格（默认）· 线宽 1.4 · 外框内缩 6 |
-| <img src="./assets/readme/examples/example-4x3.webp" width="100%" alt="竖 4 横 3 格示例：人物跃出白色网格"> | <img src="./assets/readme/examples/example-6x4.webp" width="100%" alt="竖 6 横 4 格示例：人物跃出白色网格"> |
-| 竖 4 × 横 3 格 · 线宽 1.0 · 外框内缩 5 | 竖 6 × 横 4 格 · 线宽 0.7 · 外框内缩 4 |
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="./assets/readme/examples/example-4x1.webp" width="100%" alt="3 条竖线（竖 4 × 横 1）示例：人物跃出白色竖线"></td>
+    <td align="center" width="25%"><img src="./assets/readme/examples/example-2x2.webp" width="100%" alt="2×2 格示例：人物跃出白色网格"></td>
+    <td align="center" width="25%"><img src="./assets/readme/examples/example-4x3.webp" width="100%" alt="竖 4 横 3 格示例：人物跃出白色网格"></td>
+    <td align="center" width="25%"><img src="./assets/readme/examples/example-6x4.webp" width="100%" alt="竖 6 横 4 格示例：人物跃出白色网格"></td>
+  </tr>
+  <tr>
+    <td align="center">3 条竖线（竖 4 × 横 1）<br>线宽 3.0 · 外框内缩 6</td>
+    <td align="center">2 × 2 格<br>线宽 3.2 · 外框内缩 8</td>
+    <td align="center">竖 4 × 横 3 格<br>线宽 2.2 · 外框内缩 5</td>
+    <td align="center">竖 6 × 横 4 格<br>线宽 1.8 · 外框内缩 4</td>
+  </tr>
+</table>
 
 ## 功能
 
