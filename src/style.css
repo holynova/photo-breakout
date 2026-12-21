@@ -263,6 +263,8 @@ dialog h2 { font-size: 21px; letter-spacing: -.04em; }
 .guide-steps strong { font-size: 14px; }
 .guide-steps p { color: var(--muted); font-size: 13px; line-height: 1.5; margin-top: 4px; }
 .guide-footer { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.guide-footer p { min-width: 0; }
+.guide-footer .btn { flex: none; }
 @media (max-width: 500px) {
   #guide-dialog { padding: 14px; }
   .guide-steps strong { font-size: 12px; }
