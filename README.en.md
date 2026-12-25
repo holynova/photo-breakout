@@ -10,6 +10,9 @@
   <a href="https://github.com/holynova/photo-breakout">GitHub Repository</a>
 </p>
 
+## 21-second demo
+
+https://github.com/user-attachments/assets/625d4555-59c4-48a1-aeb9-3b53535531ed
 
 ## Three steps to a breakout photo
 
@@ -20,9 +23,6 @@
 **1. Import a photo**: pick one or more portraits.　**2. Adjust the effect**: the grid appears as soon as the person is detected; adjust the cells or refine the cutout.　**3. Save the result**: happy with the grid? Hit Export.
 
 Photo Breakout is a local photo editor for breakout grids: try the sample photo or follow the three-step guide with your own. The browser segments the person on-device so they appear in front of the white grid — a "breaking out" effect. Rows, columns, line width, and frame are all adjustable; export as PNG. Photos never leave your machine.
-
-
-[Watch the 18-second introduction](https://github.com/holynova/photo-breakout/releases/tag/v1.6.2)
 
 ## Screenshots
 
